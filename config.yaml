@@ -1,0 +1,148 @@
+# ============================================================
+# Adaptive Trajectory Transfer — Master Configuration
+# ============================================================
+
+# --- Environment ---
+environment:
+  num_gates: 5
+  gate_width: 1.5          # meters
+  gate_height: 1.5          # meters
+  gate_thickness: 0.1       # meters (frame thickness)
+  arena_size: [20.0, 20.0, 10.0]  # x, y, z bounds
+  drone_radius: 0.15        # collision sphere radius
+  gravity: -9.81
+  sim_freq: 240             # PyBullet simulation Hz
+  ctrl_freq: 48             # control loop Hz
+
+# --- Virtual LiDAR ---
+lidar:
+  enabled: false
+  fov_h_deg: 90.0           # Horizontal Field of View (degrees)
+  fov_v_deg: 30.0           # Vertical Field of View (degrees)
+  resolution_h_deg: 2.0     # Horizontal angular resolution (degrees)
+  resolution_v_deg: 2.0     # Vertical angular resolution (degrees)
+  min_range_m: 0.2          # Minimum valid range (meters)
+  max_range_m: 20.0         # Maximum sensing range (meters)
+  scan_rate_hz: 20.0        # Scan frequency (Hz)
+  offset_position: [0.0, 0.0, 0.0]     # Mounting offset [x, y, z] relative to drone center
+  offset_orientation: [0.0, 0.0, 0.0, 1.0] # Mounting quaternion [x, y, z, w]
+  noise_sigma_m: 0.0        # Range noise standard deviation (meters, 0.0 = disabled)
+  dropout_prob: 0.0         # Missed return probability (0.0 = disabled)
+  scan_pattern: "grid_3d"   # "grid_3d" or "planar_2d"
+  num_threads: 0            # PyBullet rayTestBatch worker threads (0 = Bullet default)
+
+# --- Trajectory ---
+trajectory:
+  num_waypoints: 100        # resampled waypoint count
+  max_velocity: 8.0         # m/s
+  max_acceleration: 15.0    # m/s²
+  min_snap_order: 4         # polynomial order for min-snap
+
+# --- Gate Perturbation ---
+perturbation:
+  position_sigma:
+    small: 0.5              # meters
+    medium: 1.0
+    large: 2.0
+  rotation_sigma:
+    small: 5.0              # degrees
+    medium: 15.0
+    large: 30.0
+  seed: 42
+
+# --- Data Generation ---
+data_generation:
+  num_tracks: 1000
+  train_split: 0.7
+  val_split: 0.15
+  test_split: 0.15
+  images_per_gate: 10       # viewpoints per gate for pose dataset
+  image_size: 128
+  output_dir: "data/"
+
+# --- Model: GatePoseNet ---
+gate_pose_net:
+  backbone: "resnet18"
+  pretrained: true
+  image_size: 128
+  output_dim: 6             # x, y, z, roll, pitch, yaw
+  dropout: 0.2
+
+# --- Model: DisplacementNet ---
+displacement_net:
+  input_dim: null            # auto-computed: num_gates * 6 * 2
+  hidden_dims: [256, 128, 64]
+  output_dim: null           # auto-computed: num_gates * 6
+  dropout: 0.1
+  use_residual: true
+  activation: "relu"
+
+# --- Model: TrajectoryAdapterNet ---
+trajectory_adapter_net:
+  in_channels: 6             # x, y, z, vx, vy, vz
+  encoder_channels: [64, 128, 256]
+  decoder_channels: [256, 128, 64]
+  displacement_dim: null     # auto-computed: num_gates * 6
+  use_film: true             # Feature-wise Linear Modulation
+  kernel_size: 5
+  dropout: 0.1
+
+# --- Model: TrajectoryRefinerNet ---
+trajectory_refiner_net:
+  input_dim: null            # auto-computed: num_waypoints * 6
+  hidden_dims: [512, 256, 128]
+  output_dim: null           # auto-computed: num_waypoints * 6
+  residual_mode: true        # predict corrections, not absolute
+  dropout: 0.1
+  physics_weight: 0.1        # weight for physics loss
+  smoothness_weight: 0.05    # weight for smoothness loss
+
+# --- Training ---
+training:
+  batch_size: 64
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  epochs: 100
+  lr_scheduler: "cosine"     # cosine | step | plateau
+  lr_step_size: 30
+  lr_gamma: 0.1
+  early_stopping_patience: 15
+  gradient_clip: 1.0
+  num_workers: 0
+  checkpoint_dir: "checkpoints/"
+  log_dir: "logs/"
+  device: "auto"             # auto | cuda | cpu
+
+# --- Evaluation ---
+evaluation:
+  checkpoint_dir: "checkpoints/"
+  results_dir: "results/"
+  figures_dir: "results/figures/"
+  perturbation_levels: ["small", "medium", "large"]
+  num_eval_tracks: 200
+  gate_counts: [4, 5, 6, 8]
+
+# --- Ablation ---
+ablation:
+  configurations:
+    - name: "full_pipeline"
+      use_displacement_net: true
+      use_adapter_net: true
+      use_refiner_net: true
+    - name: "no_refiner"
+      use_displacement_net: true
+      use_adapter_net: true
+      use_refiner_net: false
+    - name: "geometric_only"
+      use_displacement_net: false
+      use_adapter_net: false
+      use_refiner_net: false
+    - name: "geometric_plus_refiner"
+      use_displacement_net: false
+      use_adapter_net: false
+      use_refiner_net: true
+    - name: "gt_displacement"
+      use_displacement_net: false
+      use_adapter_net: true
+      use_refiner_net: true
+      use_gt_displacement: true

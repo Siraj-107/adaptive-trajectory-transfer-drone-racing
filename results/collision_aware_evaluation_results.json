@@ -1,0 +1,239 @@
+{
+  "metadata": {
+    "num_tracks": 20,
+    "seed_start": 500000,
+    "levels": {
+      "small": [
+        0.5,
+        5.0
+      ],
+      "medium": [
+        1.0,
+        15.0
+      ],
+      "large": [
+        2.0,
+        30.0
+      ]
+    },
+    "timestamp": "2026-10-19 00:24:57"
+  },
+  "levels": {
+    "small": {
+      "oracle_minsnap": {
+        "n": 20,
+        "lap_success_count": 13,
+        "lap_success_rate": 0.65,
+        "collision_count": 7,
+        "collision_rate": 0.35,
+        "gate_pass_rate": 1.0,
+        "dynamic_feasibility_count": 20,
+        "dynamic_feasibility_rate": 1.0,
+        "solver_infeasibility_count": 0,
+        "mean_latency_ms": 93.1422300520353,
+        "max_velocity": 7.843137254901962,
+        "max_acceleration": 11.678312765348597
+      },
+      "calibrated_nominal": {
+        "n": 20,
+        "lap_success_count": 12,
+        "lap_success_rate": 0.6,
+        "collision_count": 6,
+        "collision_rate": 0.3,
+        "gate_pass_rate": 0.95,
+        "dynamic_feasibility_count": 20,
+        "dynamic_feasibility_rate": 1.0,
+        "solver_infeasibility_count": 0,
+        "mean_latency_ms": 384.9890549783595,
+        "max_velocity": 5.809177854150843,
+        "max_acceleration": 13.025214772090784
+      },
+      "collision_aware_nominal": {
+        "n": 20,
+        "lap_success_count": 14,
+        "lap_success_rate": 0.7,
+        "collision_count": 4,
+        "collision_rate": 0.2,
+        "gate_pass_rate": 0.95,
+        "dynamic_feasibility_count": 20,
+        "dynamic_feasibility_rate": 1.0,
+        "solver_infeasibility_count": 0,
+        "mean_latency_ms": 864.9348350125365,
+        "max_velocity": 5.5730634891887245,
+        "max_acceleration": 13.156728441976156
+      },
+      "active_search_baseline": {
+        "n": 20,
+        "lap_success_count": 12,
+        "lap_success_rate": 0.6,
+        "collision_count": 6,
+        "collision_rate": 0.3,
+        "gate_pass_rate": 0.95,
+        "dynamic_feasibility_count": 20,
+        "dynamic_feasibility_rate": 1.0,
+        "solver_infeasibility_count": 0,
+        "mean_latency_ms": 377.5098249549046,
+        "max_velocity": 5.809177854150843,
+        "max_acceleration": 13.025214772090784
+      },
+      "collision_aware_active_search": {
+        "n": 20,
+        "lap_success_count": 14,
+        "lap_success_rate": 0.7,
+        "collision_count": 4,
+        "collision_rate": 0.2,
+        "gate_pass_rate": 0.95,
+        "dynamic_feasibility_count": 20,
+        "dynamic_feasibility_rate": 1.0,
+        "solver_infeasibility_count": 0,
+        "mean_latency_ms": 845.5126149929129,
+        "max_velocity": 5.5730634891887245,
+        "max_acceleration": 13.156728441976156
+      }
+    },
+    "medium": {
+      "oracle_minsnap": {
+        "n": 20,
+        "lap_success_count": 14,
+        "lap_success_rate": 0.7,
+        "collision_count": 6,
+        "collision_rate": 0.3,
+        "gate_pass_rate": 1.0,
+        "dynamic_feasibility_count": 20,
+        "dynamic_feasibility_rate": 1.0,
+        "solver_infeasibility_count": 0,
+        "mean_latency_ms": 90.32849502982572,
+        "max_velocity": 7.3333608392692495,
+        "max_acceleration": 12.520726917458777
+      },
+      "calibrated_nominal": {
+        "n": 20,
+        "lap_success_count": 8,
+        "lap_success_rate": 0.4,
+        "collision_count": 11,
+        "collision_rate": 0.55,
+        "gate_pass_rate": 0.9099999999999999,
+        "dynamic_feasibility_count": 20,
+        "dynamic_feasibility_rate": 1.0,
+        "solver_infeasibility_count": 0,
+        "mean_latency_ms": 368.11102002393454,
+        "max_velocity": 7.54921249884501,
+        "max_acceleration": 13.502592842814845
+      },
+      "collision_aware_nominal": {
+        "n": 20,
+        "lap_success_count": 8,
+        "lap_success_rate": 0.4,
+        "collision_count": 10,
+        "collision_rate": 0.5,
+        "gate_pass_rate": 0.9099999999999999,
+        "dynamic_feasibility_count": 20,
+        "dynamic_feasibility_rate": 1.0,
+        "solver_infeasibility_count": 0,
+        "mean_latency_ms": 795.1930099981837,
+        "max_velocity": 7.54921249884501,
+        "max_acceleration": 13.498465261879026
+      },
+      "active_search_baseline": {
+        "n": 20,
+        "lap_success_count": 8,
+        "lap_success_rate": 0.4,
+        "collision_count": 11,
+        "collision_rate": 0.55,
+        "gate_pass_rate": 0.9200000000000002,
+        "dynamic_feasibility_count": 20,
+        "dynamic_feasibility_rate": 1.0,
+        "solver_infeasibility_count": 0,
+        "mean_latency_ms": 366.2410549703054,
+        "max_velocity": 7.54921249884501,
+        "max_acceleration": 13.502592842814845
+      },
+      "collision_aware_active_search": {
+        "n": 20,
+        "lap_success_count": 8,
+        "lap_success_rate": 0.4,
+        "collision_count": 10,
+        "collision_rate": 0.5,
+        "gate_pass_rate": 0.9200000000000002,
+        "dynamic_feasibility_count": 20,
+        "dynamic_feasibility_rate": 1.0,
+        "solver_infeasibility_count": 0,
+        "mean_latency_ms": 802.9086500057019,
+        "max_velocity": 7.54921249884501,
+        "max_acceleration": 13.498465261879026
+      }
+    },
+    "large": {
+      "oracle_minsnap": {
+        "n": 20,
+        "lap_success_count": 13,
+        "lap_success_rate": 0.65,
+        "collision_count": 7,
+        "collision_rate": 0.35,
+        "gate_pass_rate": 1.0,
+        "dynamic_feasibility_count": 20,
+        "dynamic_feasibility_rate": 1.0,
+        "solver_infeasibility_count": 0,
+        "mean_latency_ms": 95.43536501005292,
+        "max_velocity": 7.843137254901961,
+        "max_acceleration": 10.944861984907943
+      },
+      "calibrated_nominal": {
+        "n": 20,
+        "lap_success_count": 1,
+        "lap_success_rate": 0.05,
+        "collision_count": 10,
+        "collision_rate": 0.5,
+        "gate_pass_rate": 0.55,
+        "dynamic_feasibility_count": 20,
+        "dynamic_feasibility_rate": 1.0,
+        "solver_infeasibility_count": 0,
+        "mean_latency_ms": 342.697904992383,
+        "max_velocity": 5.753624484726118,
+        "max_acceleration": 13.953935849437705
+      },
+      "collision_aware_nominal": {
+        "n": 20,
+        "lap_success_count": 1,
+        "lap_success_rate": 0.05,
+        "collision_count": 10,
+        "collision_rate": 0.5,
+        "gate_pass_rate": 0.5400000000000001,
+        "dynamic_feasibility_count": 20,
+        "dynamic_feasibility_rate": 1.0,
+        "solver_infeasibility_count": 1,
+        "mean_latency_ms": 798.794909985736,
+        "max_velocity": 5.7429325518936105,
+        "max_acceleration": 14.166326311946413
+      },
+      "active_search_baseline": {
+        "n": 20,
+        "lap_success_count": 2,
+        "lap_success_rate": 0.1,
+        "collision_count": 15,
+        "collision_rate": 0.75,
+        "gate_pass_rate": 0.6500000000000001,
+        "dynamic_feasibility_count": 20,
+        "dynamic_feasibility_rate": 1.0,
+        "solver_infeasibility_count": 0,
+        "mean_latency_ms": 393.30849496182054,
+        "max_velocity": 6.577127829668744,
+        "max_acceleration": 13.824026480101105
+      },
+      "collision_aware_active_search": {
+        "n": 20,
+        "lap_success_count": 2,
+        "lap_success_rate": 0.1,
+        "collision_count": 14,
+        "collision_rate": 0.7,
+        "gate_pass_rate": 0.5700000000000001,
+        "dynamic_feasibility_count": 20,
+        "dynamic_feasibility_rate": 1.0,
+        "solver_infeasibility_count": 3,
+        "mean_latency_ms": 798.1876450357959,
+        "max_velocity": 6.087302614553873,
+        "max_acceleration": 13.824026480101105
+      }
+    }
+  }
+}

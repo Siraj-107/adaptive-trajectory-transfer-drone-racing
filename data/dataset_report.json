@@ -1,0 +1,27 @@
+{
+  "track_splits": {
+    "num_tracks": 1000,
+    "train_tracks": 700,
+    "val_tracks": 150,
+    "test_tracks": 150,
+    "zero_leakage": true
+  },
+  "kinematics": {
+    "max_velocity": 7.843284606933594,
+    "mean_max_velocity": 7.001975160360336,
+    "max_acceleration": 14.826253890991211,
+    "mean_max_acceleration": 13.893720906257629,
+    "mean_length": 44.52254844093323,
+    "mean_duration": 8.851330203056335
+  },
+  "visual_samples": {
+    "train": 35000,
+    "val": 7500,
+    "test": 7500
+  },
+  "perturbation_distribution": {
+    "small": 1002,
+    "large": 999,
+    "medium": 999
+  }
+}

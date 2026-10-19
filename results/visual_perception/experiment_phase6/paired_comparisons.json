@@ -1,0 +1,47 @@
+{
+  "small": {
+    "hybrid_search_vs_nominal": {
+      "lap_success_nominal": 0.6,
+      "lap_success_search": 0.6,
+      "lap_success_gain": 0.0,
+      "pass_rate_nominal": 0.95,
+      "pass_rate_search": 0.95,
+      "pass_rate_gain": 0.0,
+      "collision_rate_nominal": 0.3,
+      "collision_rate_search": 0.3,
+      "visibility_nominal": 1.0,
+      "visibility_search": 1.0,
+      "visibility_gain": 0.0
+    }
+  },
+  "medium": {
+    "hybrid_search_vs_nominal": {
+      "lap_success_nominal": 0.4,
+      "lap_success_search": 0.4,
+      "lap_success_gain": 0.0,
+      "pass_rate_nominal": 0.9,
+      "pass_rate_search": 0.9099999999999999,
+      "pass_rate_gain": 0.009999999999999898,
+      "collision_rate_nominal": 0.55,
+      "collision_rate_search": 0.55,
+      "visibility_nominal": 0.99,
+      "visibility_search": 1.0,
+      "visibility_gain": 0.010000000000000009
+    }
+  },
+  "large": {
+    "hybrid_search_vs_nominal": {
+      "lap_success_nominal": 0.05,
+      "lap_success_search": 0.1,
+      "lap_success_gain": 0.05,
+      "pass_rate_nominal": 0.5000000000000001,
+      "pass_rate_search": 0.52,
+      "pass_rate_gain": 0.019999999999999907,
+      "collision_rate_nominal": 0.6,
+      "collision_rate_search": 0.7,
+      "visibility_nominal": 0.76,
+      "visibility_search": 0.98,
+      "visibility_gain": 0.21999999999999997
+    }
+  }
+}

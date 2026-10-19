@@ -1,0 +1,230 @@
+{
+  "metadata": {
+    "num_tracks": 20,
+    "seed_start": 500000,
+    "levels": {
+      "small": [
+        0.5,
+        5.0
+      ],
+      "medium": [
+        1.0,
+        15.0
+      ],
+      "large": [
+        2.0,
+        30.0
+      ]
+    },
+    "timestamp": "2026-10-18 11:50:05"
+  },
+  "levels": {
+    "small": {
+      "task_metrics": {
+        "oracle_minsnap": {
+          "n": 20,
+          "gate_pass_rate": 1.0,
+          "complete_lap_success": 0.65,
+          "collision_rate": 0.35,
+          "safety_rate": 0.65,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.843137254901962,
+          "max_acceleration": 11.678312765348597,
+          "mean_time_ms": 34.49092998635024
+        },
+        "baseline_nominal": {
+          "n": 20,
+          "gate_pass_rate": 0.95,
+          "complete_lap_success": 0.6,
+          "collision_rate": 0.3,
+          "safety_rate": 0.6,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 5.809177854150843,
+          "max_acceleration": 13.025214772090784,
+          "mean_time_ms": 285.6303899898194
+        },
+        "calibrated_nominal": {
+          "n": 20,
+          "gate_pass_rate": 0.95,
+          "complete_lap_success": 0.6,
+          "collision_rate": 0.3,
+          "safety_rate": 0.6,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 5.809177854150843,
+          "max_acceleration": 13.025214772090784,
+          "mean_time_ms": 342.54772001877427
+        },
+        "calibrated_active_search": {
+          "n": 20,
+          "gate_pass_rate": 0.95,
+          "complete_lap_success": 0.6,
+          "collision_rate": 0.3,
+          "safety_rate": 0.6,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 5.809177854150843,
+          "max_acceleration": 13.025214772090784,
+          "mean_time_ms": 326.10627501271665
+        }
+      },
+      "perception_metrics": {
+        "baseline": {
+          "mean_normal_err_deg": 11.564025411041037,
+          "mean_geodesic_err_deg": 16.521680646782567,
+          "mean_fallback_rate": 0.0,
+          "total_necker_normal_inversions": 0
+        },
+        "calibrated": {
+          "mean_normal_err_deg": 11.564025411041037,
+          "mean_geodesic_err_deg": 16.521680646782567,
+          "mean_fallback_rate": 0.0,
+          "total_plausibility_rejections": 0
+        },
+        "search": {
+          "mean_normal_err_deg": 11.564025411041037,
+          "mean_geodesic_err_deg": 16.521680646782567,
+          "mean_fallback_rate": 0.0,
+          "mean_camera_captures": 5.0,
+          "search_invocations": 0
+        }
+      }
+    },
+    "medium": {
+      "task_metrics": {
+        "oracle_minsnap": {
+          "n": 20,
+          "gate_pass_rate": 1.0,
+          "complete_lap_success": 0.7,
+          "collision_rate": 0.3,
+          "safety_rate": 0.6,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.3333608392692495,
+          "max_acceleration": 12.520726917458777,
+          "mean_time_ms": 31.939990015234798
+        },
+        "baseline_nominal": {
+          "n": 20,
+          "gate_pass_rate": 0.9,
+          "complete_lap_success": 0.4,
+          "collision_rate": 0.55,
+          "safety_rate": 0.35,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.54921249884501,
+          "max_acceleration": 13.502592842814845,
+          "mean_time_ms": 243.606684950646
+        },
+        "calibrated_nominal": {
+          "n": 20,
+          "gate_pass_rate": 0.9099999999999999,
+          "complete_lap_success": 0.4,
+          "collision_rate": 0.55,
+          "safety_rate": 0.35,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.54921249884501,
+          "max_acceleration": 13.502592842814845,
+          "mean_time_ms": 241.42619498306885
+        },
+        "calibrated_active_search": {
+          "n": 20,
+          "gate_pass_rate": 0.9200000000000002,
+          "complete_lap_success": 0.4,
+          "collision_rate": 0.55,
+          "safety_rate": 0.35,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.54921249884501,
+          "max_acceleration": 13.502592842814845,
+          "mean_time_ms": 261.4958450314589
+        }
+      },
+      "perception_metrics": {
+        "baseline": {
+          "mean_normal_err_deg": 17.085127951327653,
+          "mean_geodesic_err_deg": 25.132659901568392,
+          "mean_fallback_rate": 0.01,
+          "total_necker_normal_inversions": 1
+        },
+        "calibrated": {
+          "mean_normal_err_deg": 16.23949170344966,
+          "mean_geodesic_err_deg": 24.3424085303545,
+          "mean_fallback_rate": 0.01,
+          "total_plausibility_rejections": 0
+        },
+        "search": {
+          "mean_normal_err_deg": 16.30430395568784,
+          "mean_geodesic_err_deg": 24.413360928588244,
+          "mean_fallback_rate": 0.0,
+          "mean_camera_captures": 5.15,
+          "search_invocations": 1
+        }
+      }
+    },
+    "large": {
+      "task_metrics": {
+        "oracle_minsnap": {
+          "n": 20,
+          "gate_pass_rate": 1.0,
+          "complete_lap_success": 0.65,
+          "collision_rate": 0.35,
+          "safety_rate": 0.2,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.843137254901961,
+          "max_acceleration": 10.944861984907943,
+          "mean_time_ms": 40.12399498606101
+        },
+        "baseline_nominal": {
+          "n": 20,
+          "gate_pass_rate": 0.5000000000000001,
+          "complete_lap_success": 0.05,
+          "collision_rate": 0.6,
+          "safety_rate": 0.05,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 5.753624484726118,
+          "max_acceleration": 13.953935849437705,
+          "mean_time_ms": 233.32488004816696
+        },
+        "calibrated_nominal": {
+          "n": 20,
+          "gate_pass_rate": 0.55,
+          "complete_lap_success": 0.05,
+          "collision_rate": 0.5,
+          "safety_rate": 0.05,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 5.753624484726118,
+          "max_acceleration": 13.953935849437705,
+          "mean_time_ms": 233.0934800207615
+        },
+        "calibrated_active_search": {
+          "n": 20,
+          "gate_pass_rate": 0.6500000000000001,
+          "complete_lap_success": 0.1,
+          "collision_rate": 0.75,
+          "safety_rate": 0.05,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 6.577127829668744,
+          "max_acceleration": 13.824026480101105,
+          "mean_time_ms": 330.75290000997484
+        }
+      },
+      "perception_metrics": {
+        "baseline": {
+          "mean_normal_err_deg": 33.077879478344464,
+          "mean_geodesic_err_deg": 45.87602520433701,
+          "mean_fallback_rate": 0.24000000000000005,
+          "total_necker_normal_inversions": 6
+        },
+        "calibrated": {
+          "mean_normal_err_deg": 31.887969188474898,
+          "mean_geodesic_err_deg": 44.646934304047385,
+          "mean_fallback_rate": 0.26000000000000006,
+          "total_plausibility_rejections": 2
+        },
+        "search": {
+          "mean_normal_err_deg": 29.69336119020728,
+          "mean_geodesic_err_deg": 42.96900131263442,
+          "mean_fallback_rate": 0.09,
+          "mean_camera_captures": 16.1,
+          "search_invocations": 15
+        }
+      }
+    }
+  }
+}

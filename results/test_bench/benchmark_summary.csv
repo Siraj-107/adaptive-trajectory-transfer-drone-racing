@@ -1,0 +1,2 @@
+level,method,ate_rmse_mean,ate_rmse_std,gate_pass_rate,all_gates_passed_rate,collision_rate,mean_jerk,latency_ms
+small,minsnap_replan,0.0873,0.0331,1.0000,0.3333,0.6667,11.5721,31.39

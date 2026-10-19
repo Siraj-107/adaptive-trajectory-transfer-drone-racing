@@ -1,0 +1,16 @@
+level,method,lap_success_count,lap_success_pct,collision_count,collision_pct,gate_pass_rate_pct,dynamic_feasibility_pct,solver_infeasibility_count,latency_ms
+small,oracle_minsnap,13/20,65.0%,7/20,35.0%,100.0%,100.0%,0,93.1
+small,calibrated_nominal,12/20,60.0%,6/20,30.0%,95.0%,100.0%,0,385.0
+small,collision_aware_nominal,14/20,70.0%,4/20,20.0%,95.0%,100.0%,0,864.9
+small,active_search_baseline,12/20,60.0%,6/20,30.0%,95.0%,100.0%,0,377.5
+small,collision_aware_active_search,14/20,70.0%,4/20,20.0%,95.0%,100.0%,0,845.5
+medium,oracle_minsnap,14/20,70.0%,6/20,30.0%,100.0%,100.0%,0,90.3
+medium,calibrated_nominal,8/20,40.0%,11/20,55.0%,91.0%,100.0%,0,368.1
+medium,collision_aware_nominal,8/20,40.0%,10/20,50.0%,91.0%,100.0%,0,795.2
+medium,active_search_baseline,8/20,40.0%,11/20,55.0%,92.0%,100.0%,0,366.2
+medium,collision_aware_active_search,8/20,40.0%,10/20,50.0%,92.0%,100.0%,0,802.9
+large,oracle_minsnap,13/20,65.0%,7/20,35.0%,100.0%,100.0%,0,95.4
+large,calibrated_nominal,1/20,5.0%,10/20,50.0%,55.0%,100.0%,0,342.7
+large,collision_aware_nominal,1/20,5.0%,10/20,50.0%,54.0%,100.0%,1,798.8
+large,active_search_baseline,2/20,10.0%,15/20,75.0%,65.0%,100.0%,0,393.3
+large,collision_aware_active_search,2/20,10.0%,14/20,70.0%,57.0%,100.0%,3,798.2

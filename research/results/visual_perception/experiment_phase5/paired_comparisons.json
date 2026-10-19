@@ -1,0 +1,26 @@
+{
+  "small": {
+    "hybrid_leadin_vs_baseline_diff": 1,
+    "hybrid_centered_vs_leadin_diff": 11,
+    "hybrid_centered_vs_baseline_diff": 12,
+    "full_ml_leadin_vs_baseline_diff": 0,
+    "full_ml_centered_vs_leadin_diff": 8,
+    "full_ml_centered_vs_baseline_diff": 8
+  },
+  "medium": {
+    "hybrid_leadin_vs_baseline_diff": 0,
+    "hybrid_centered_vs_leadin_diff": 8,
+    "hybrid_centered_vs_baseline_diff": 8,
+    "full_ml_leadin_vs_baseline_diff": 0,
+    "full_ml_centered_vs_leadin_diff": 10,
+    "full_ml_centered_vs_baseline_diff": 10
+  },
+  "large": {
+    "hybrid_leadin_vs_baseline_diff": 0,
+    "hybrid_centered_vs_leadin_diff": 1,
+    "hybrid_centered_vs_baseline_diff": 1,
+    "full_ml_leadin_vs_baseline_diff": 0,
+    "full_ml_centered_vs_leadin_diff": 0,
+    "full_ml_centered_vs_baseline_diff": 0
+  }
+}

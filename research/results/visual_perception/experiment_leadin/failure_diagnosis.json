@@ -1,0 +1,5466 @@
+{
+  "small": {
+    "minsnap_replan (Oracle)": [
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 4,
+        "total_collisions": 1,
+        "colliding_gates": [
+          4
+        ],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6761701847276799,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6970080870692602,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.4828315907618409,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 4,
+        "total_collisions": 1,
+        "colliding_gates": [
+          4
+        ],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.694424719332504,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          1
+        ],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6914359150285303,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6990694388116986,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 4,
+        "total_collisions": 1,
+        "colliding_gates": [
+          4
+        ],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6943981639282935,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.5426265998404762,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.69869539857975,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          1
+        ],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.3705948493334514,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 4,
+        "total_collisions": 1,
+        "colliding_gates": [
+          4
+        ],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6964791921992944,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6918816809529879,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6419686868118466,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          0,
+          4
+        ],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.022878496071013235,
+        "gate0_collision": true,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6986342632583424,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6965522990813582,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6951116967444727,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6875920944826012,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6987184525912442,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6771809788682435,
+        "gate0_collision": false,
+        "gate0_passed": true
+      }
+    ],
+    "visual_full_ml (Baseline)": [
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 4,
+        "colliding_gates": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          1,
+          2
+        ],
+        "gate0_clearance_m": 0.0,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 2,
+        "colliding_gates": [
+          1,
+          2
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.21541006479662622,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          0,
+          2
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.0,
+        "gate0_collision": true,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 3,
+        "colliding_gates": [
+          0,
+          3,
+          4
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          1,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.1321963203229217,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 5,
+        "colliding_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.13467524057213615,
+        "gate0_collision": true,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          1
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.19856866264002215,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 4,
+        "colliding_gates": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.011207115837028533,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 4,
+        "colliding_gates": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          2
+        ],
+        "gate0_clearance_m": 0.3149302222761191,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 2,
+        "total_collisions": 2,
+        "colliding_gates": [
+          2,
+          4
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.18116217751670266,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          0,
+          1
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.0,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 3,
+        "colliding_gates": [
+          0,
+          3,
+          4
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          1,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.0,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 2,
+        "total_collisions": 2,
+        "colliding_gates": [
+          3,
+          4
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          1
+        ],
+        "gate0_clearance_m": 0.2501304894498311,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 4,
+        "colliding_gates": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.06648878052563928,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 3,
+        "colliding_gates": [
+          0,
+          1,
+          4
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.04519757315694782,
+        "gate0_collision": true,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.25866498246888947,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 2,
+        "total_collisions": 2,
+        "colliding_gates": [
+          2,
+          3
+        ],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.24267477803720294,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 2,
+        "total_collisions": 2,
+        "colliding_gates": [
+          2,
+          3
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          1,
+          4
+        ],
+        "gate0_clearance_m": 0.21421544505683282,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          0
+        ],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.0,
+        "gate0_collision": true,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 2,
+        "colliding_gates": [
+          1,
+          3
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          2,
+          4
+        ],
+        "gate0_clearance_m": 0.18975329852572714,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          0,
+          1
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.07687789207886657,
+        "gate0_collision": true,
+        "gate0_passed": false
+      }
+    ],
+    "visual_full_ml (Lead-In)": [
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 3,
+        "colliding_gates": [
+          1,
+          3,
+          4
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          1,
+          2
+        ],
+        "gate0_clearance_m": 0.6185640087715917,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 2,
+        "colliding_gates": [
+          1,
+          2
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6291135291754313,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          2
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6179882215385885,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 3,
+        "total_collisions": 2,
+        "colliding_gates": [
+          3,
+          4
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.6438012660972983,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 4,
+        "colliding_gates": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.5836591540616264,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          1
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.46783966704406504,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 3,
+        "colliding_gates": [
+          1,
+          3,
+          4
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.5027870438264208,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 4,
+        "colliding_gates": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          2
+        ],
+        "gate0_clearance_m": 0.607738478836377,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 2,
+        "total_collisions": 2,
+        "colliding_gates": [
+          2,
+          4
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.654546737386688,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          0,
+          1
+        ],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.0,
+        "gate0_collision": true,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 3,
+        "total_collisions": 2,
+        "colliding_gates": [
+          3,
+          4
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.539072050014227,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 2,
+        "total_collisions": 2,
+        "colliding_gates": [
+          3,
+          4
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          1
+        ],
+        "gate0_clearance_m": 0.6303731465570471,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 3,
+        "colliding_gates": [
+          1,
+          2,
+          4
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.56146354977147,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          4
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          3
+        ],
+        "gate0_clearance_m": 0.6205635580931463,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6624359372198237,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 2,
+        "total_collisions": 2,
+        "colliding_gates": [
+          2,
+          3
+        ],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6546583373551976,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 2,
+        "total_collisions": 2,
+        "colliding_gates": [
+          2,
+          3
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          1,
+          4
+        ],
+        "gate0_clearance_m": 0.6254044439291555,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          0,
+          1
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.0,
+        "gate0_collision": true,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 2,
+        "colliding_gates": [
+          1,
+          3
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          2,
+          4
+        ],
+        "gate0_clearance_m": 0.5602901544454014,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          1
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.5667776560054038,
+        "gate0_collision": false,
+        "gate0_passed": true
+      }
+    ],
+    "visual_hybrid (Baseline)": [
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 4,
+        "total_collisions": 1,
+        "colliding_gates": [
+          4
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.5185659630112273,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 4,
+        "colliding_gates": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.17628634313995845,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          0
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.12646044594272196,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 3,
+        "total_collisions": 2,
+        "colliding_gates": [
+          3,
+          4
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          1,
+          2
+        ],
+        "gate0_clearance_m": 0.2664991585118116,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          1
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          1,
+          3
+        ],
+        "gate0_clearance_m": 0.29826533051399257,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          1
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.31076136579188574,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 3,
+        "colliding_gates": [
+          0,
+          1,
+          3
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          2
+        ],
+        "gate0_clearance_m": 0.0,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 3,
+        "colliding_gates": [
+          1,
+          2,
+          3
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          1
+        ],
+        "gate0_clearance_m": 0.35230062165170895,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 3,
+        "colliding_gates": [
+          0,
+          2,
+          3
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          1,
+          2,
+          4
+        ],
+        "gate0_clearance_m": 0.09408874401605975,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 3,
+        "colliding_gates": [
+          0,
+          1,
+          3
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.013942749221731152,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          0,
+          3
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          1,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.0,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 2,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.24919462593092806,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 4,
+        "colliding_gates": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          2,
+          4
+        ],
+        "gate0_clearance_m": 0.0472076856834715,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 1,
+        "total_collisions": 2,
+        "colliding_gates": [
+          3,
+          4
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          2,
+          4
+        ],
+        "gate0_clearance_m": 0.20660345671230107,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 2,
+        "total_collisions": 2,
+        "colliding_gates": [
+          2,
+          4
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          1,
+          3
+        ],
+        "gate0_clearance_m": 0.1611630735247789,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 3,
+        "colliding_gates": [
+          1,
+          2,
+          4
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          1,
+          3
+        ],
+        "gate0_clearance_m": 0.5118889142880236,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 4,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.17884726200562479,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 3,
+        "total_collisions": 1,
+        "colliding_gates": [
+          3
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "gate0_clearance_m": 0.17737937911292637,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 4,
+        "total_collisions": 1,
+        "colliding_gates": [
+          4
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.511655145031529,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 3,
+        "colliding_gates": [
+          0,
+          1,
+          2
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          1,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.1375596053183473,
+        "gate0_collision": true,
+        "gate0_passed": false
+      }
+    ],
+    "visual_hybrid (Lead-In)": [
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 4,
+        "total_collisions": 1,
+        "colliding_gates": [
+          4
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.6185705703353434,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 4,
+        "colliding_gates": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.6291309643952016,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6179923523223811,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 3,
+        "total_collisions": 2,
+        "colliding_gates": [
+          3,
+          4
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          1,
+          2
+        ],
+        "gate0_clearance_m": 0.6438047707283392,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          1
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          1,
+          3
+        ],
+        "gate0_clearance_m": 0.5836525814204611,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          1
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6743463805162516,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 2,
+        "colliding_gates": [
+          1,
+          3
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          2
+        ],
+        "gate0_clearance_m": 0.4938920295155767,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 3,
+        "colliding_gates": [
+          1,
+          2,
+          3
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          1
+        ],
+        "gate0_clearance_m": 0.607737550489769,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 2,
+        "total_collisions": 2,
+        "colliding_gates": [
+          2,
+          3
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "gate0_clearance_m": 0.6545467796702072,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          3
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          4
+        ],
+        "gate0_clearance_m": 0.5872940136205483,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 3,
+        "total_collisions": 1,
+        "colliding_gates": [
+          3
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.5390876090609504,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 2,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6303809505308419,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 3,
+        "colliding_gates": [
+          1,
+          2,
+          3
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          2,
+          4
+        ],
+        "gate0_clearance_m": 0.561469324945578,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          3
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          4
+        ],
+        "gate0_clearance_m": 0.6203903207245143,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 2,
+        "total_collisions": 2,
+        "colliding_gates": [
+          2,
+          4
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          1,
+          3
+        ],
+        "gate0_clearance_m": 0.1611630735247789,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 3,
+        "colliding_gates": [
+          1,
+          2,
+          4
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          1,
+          3
+        ],
+        "gate0_clearance_m": 0.6546565418206196,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 4,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.6254128173690878,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 3,
+        "total_collisions": 1,
+        "colliding_gates": [
+          3
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "gate0_clearance_m": 0.17737937911292637,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 4,
+        "total_collisions": 1,
+        "colliding_gates": [
+          4
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.6495686024385388,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 2,
+        "colliding_gates": [
+          1,
+          2
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.566753054686885,
+        "gate0_collision": false,
+        "gate0_passed": true
+      }
+    ]
+  },
+  "medium": {
+    "minsnap_replan (Oracle)": [
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6918917778328668,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.697822794839817,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6851691686716068,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 4,
+        "total_collisions": 1,
+        "colliding_gates": [
+          4
+        ],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6890688611286802,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          1
+        ],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6953214225288628,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6987195620020135,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 3,
+        "total_collisions": 2,
+        "colliding_gates": [
+          3,
+          4
+        ],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6972405047618551,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 3,
+        "total_collisions": 1,
+        "colliding_gates": [
+          3
+        ],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6991581454730968,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6982702104936491,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6703136499366624,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 3,
+        "total_collisions": 2,
+        "colliding_gates": [
+          3,
+          4
+        ],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6954099119474454,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6911650793874737,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6649306343302328,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          0
+        ],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.092430493063241,
+        "gate0_collision": true,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6979415245332729,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6976301744650316,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6953874646044753,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6714286473729931,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6985681852174274,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6877528094729795,
+        "gate0_collision": false,
+        "gate0_passed": true
+      }
+    ],
+    "visual_full_ml (Baseline)": [
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 4,
+        "colliding_gates": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.04493667677010152,
+        "gate0_collision": true,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 4,
+        "colliding_gates": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          2,
+          4
+        ],
+        "gate0_clearance_m": 0.03186780707166208,
+        "gate0_collision": true,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          0,
+          2
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          1,
+          4
+        ],
+        "gate0_clearance_m": 0.11981995349738478,
+        "gate0_collision": true,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 3,
+        "total_collisions": 2,
+        "colliding_gates": [
+          3,
+          4
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          1,
+          2
+        ],
+        "gate0_clearance_m": 0.4975565379704991,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          0,
+          2
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.10187293812792418,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          0,
+          3
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          1,
+          2
+        ],
+        "gate0_clearance_m": 0.0,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          0,
+          3
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.0,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          0,
+          1
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.0,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 5,
+        "colliding_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.13204791740585314,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 3,
+        "colliding_gates": [
+          1,
+          3,
+          4
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          2
+        ],
+        "gate0_clearance_m": 0.20637205338832054,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 4,
+        "colliding_gates": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          1
+        ],
+        "gate0_clearance_m": 0.0,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 4,
+        "colliding_gates": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.28197929411999884,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 4,
+        "colliding_gates": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          2
+        ],
+        "gate0_clearance_m": 0.04205564386020267,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          2,
+          4
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          3
+        ],
+        "gate0_clearance_m": 0.21819057133150338,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 2,
+        "colliding_gates": [
+          1,
+          2
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.23505028697877328,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 4,
+        "colliding_gates": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          1
+        ],
+        "gate0_clearance_m": 0.08152481050718059,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 3,
+        "colliding_gates": [
+          1,
+          2,
+          3
+        ],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 1.9183545876462762,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 2,
+        "colliding_gates": [
+          1,
+          2
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.3125768698405353,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 4,
+        "colliding_gates": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          1
+        ],
+        "gate0_clearance_m": 0.08802576846047931,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          1
+        ],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 1.7253139548392826,
+        "gate0_collision": false,
+        "gate0_passed": false
+      }
+    ],
+    "visual_full_ml (Lead-In)": [
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 3,
+        "colliding_gates": [
+          1,
+          2,
+          3
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.5584161080617016,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 3,
+        "colliding_gates": [
+          1,
+          2,
+          3
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          2,
+          4
+        ],
+        "gate0_clearance_m": 0.430274406528497,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          2
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          4
+        ],
+        "gate0_clearance_m": 0.5933548409127692,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 3,
+        "total_collisions": 2,
+        "colliding_gates": [
+          3,
+          4
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          1,
+          2
+        ],
+        "gate0_clearance_m": 0.5167397027888436,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          2
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.4977068959237035,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 3,
+        "total_collisions": 1,
+        "colliding_gates": [
+          3
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          1,
+          2
+        ],
+        "gate0_clearance_m": 0.4924102890400902,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          3
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.4426508291804956,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          0,
+          1
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.0,
+        "gate0_collision": true,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 4,
+        "colliding_gates": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.5953379641553036,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 3,
+        "colliding_gates": [
+          1,
+          3,
+          4
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          2
+        ],
+        "gate0_clearance_m": 0.20637205338832054,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 2,
+        "total_collisions": 3,
+        "colliding_gates": [
+          2,
+          3,
+          4
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          1
+        ],
+        "gate0_clearance_m": 0.29903796998246035,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 4,
+        "colliding_gates": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.4524780883147559,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 3,
+        "colliding_gates": [
+          1,
+          2,
+          3
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          2
+        ],
+        "gate0_clearance_m": 0.36146636298008983,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 1,
+        "total_collisions": 2,
+        "colliding_gates": [
+          2,
+          4
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          3
+        ],
+        "gate0_clearance_m": 0.559489314960481,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 2,
+        "colliding_gates": [
+          1,
+          2
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6154379461478007,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 2,
+        "total_collisions": 3,
+        "colliding_gates": [
+          2,
+          3,
+          4
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          1
+        ],
+        "gate0_clearance_m": 0.5238006288718124,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 3,
+        "colliding_gates": [
+          1,
+          2,
+          3
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.6705323182374603,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 2,
+        "colliding_gates": [
+          1,
+          2
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.3125768698405353,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 2,
+        "total_collisions": 3,
+        "colliding_gates": [
+          2,
+          3,
+          4
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          1
+        ],
+        "gate0_clearance_m": 0.48833533132584894,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          1
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.4359019327892173,
+        "gate0_collision": false,
+        "gate0_passed": true
+      }
+    ],
+    "visual_hybrid (Baseline)": [
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 3,
+        "colliding_gates": [
+          1,
+          2,
+          3
+        ],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.36869582002659856,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          1
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.2883840746608248,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          0,
+          1
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          2,
+          4
+        ],
+        "gate0_clearance_m": 0.1064519190753493,
+        "gate0_collision": true,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 5,
+        "colliding_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 0.0,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 3,
+        "colliding_gates": [
+          1,
+          3,
+          4
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.226082976698677,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 4,
+        "total_collisions": 1,
+        "colliding_gates": [
+          4
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.4304837587630554,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 3,
+        "colliding_gates": [
+          0,
+          2,
+          4
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          3
+        ],
+        "gate0_clearance_m": 0.05082863394469388,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 3,
+        "colliding_gates": [
+          0,
+          1,
+          3
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.08342801792649601,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          0,
+          2
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          1,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.06506875546800572,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          0
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          1,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.0,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 2,
+        "total_collisions": 2,
+        "colliding_gates": [
+          2,
+          3
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          1
+        ],
+        "gate0_clearance_m": 0.4842348765961464,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 3,
+        "colliding_gates": [
+          0,
+          2,
+          4
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          1,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.031007112769633687,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 3,
+        "colliding_gates": [
+          1,
+          2,
+          4
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          1
+        ],
+        "gate0_clearance_m": 0.3404346219237817,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          3
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          1,
+          2,
+          4
+        ],
+        "gate0_clearance_m": 0.21821355220769445,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 4,
+        "colliding_gates": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.025301099164839982,
+        "gate0_collision": true,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 2,
+        "total_collisions": 2,
+        "colliding_gates": [
+          3,
+          4
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          1
+        ],
+        "gate0_clearance_m": 0.1907063976624665,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 2,
+        "passed_gates": [
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.7525724158626139,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 2,
+        "colliding_gates": [
+          1,
+          4
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.21696639881093505,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 2,
+        "total_collisions": 1,
+        "colliding_gates": [
+          2
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.4907764251786795,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          3,
+          4
+        ],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 1.6581670520775178,
+        "gate0_collision": false,
+        "gate0_passed": false
+      }
+    ],
+    "visual_hybrid (Lead-In)": [
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 3,
+        "colliding_gates": [
+          1,
+          2,
+          3
+        ],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.5583380013466509,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          1
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.43026736832221674,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          1
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          2,
+          4
+        ],
+        "gate0_clearance_m": 0.5933629458018579,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 4,
+        "colliding_gates": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.5167595745712187,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 3,
+        "colliding_gates": [
+          1,
+          3,
+          4
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.4977058752283749,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 4,
+        "total_collisions": 1,
+        "colliding_gates": [
+          4
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.49239886217018924,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 1,
+        "total_collisions": 2,
+        "colliding_gates": [
+          2,
+          4
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          3
+        ],
+        "gate0_clearance_m": 0.33101535167815777,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 2,
+        "colliding_gates": [
+          1,
+          3
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.6304754453955577,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 2,
+        "total_collisions": 1,
+        "colliding_gates": [
+          2
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.5953454514111901,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 4,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.4351083547482353,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 2,
+        "total_collisions": 2,
+        "colliding_gates": [
+          2,
+          3
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          1
+        ],
+        "gate0_clearance_m": 0.29901111614403425,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 2,
+        "total_collisions": 2,
+        "colliding_gates": [
+          2,
+          4
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.37062667887847495,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 3,
+        "colliding_gates": [
+          1,
+          2,
+          4
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          1
+        ],
+        "gate0_clearance_m": 0.36146899046845415,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 3,
+        "total_collisions": 1,
+        "colliding_gates": [
+          3
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "gate0_clearance_m": 0.21821355220769445,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 1,
+        "total_collisions": 3,
+        "colliding_gates": [
+          2,
+          3,
+          4
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.6155918536103537,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 2,
+        "total_collisions": 2,
+        "colliding_gates": [
+          3,
+          4
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          1
+        ],
+        "gate0_clearance_m": 0.5237953833686243,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 1,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.6705003439799027,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 2,
+        "colliding_gates": [
+          1,
+          4
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.5445489129805149,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 2,
+        "total_collisions": 1,
+        "colliding_gates": [
+          2
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6447074525407073,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 1,
+        "total_collisions": 2,
+        "colliding_gates": [
+          3,
+          4
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.43591253723806633,
+        "gate0_collision": false,
+        "gate0_passed": true
+      }
+    ]
+  },
+  "large": {
+    "minsnap_replan (Oracle)": [
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6982626329337764,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 4,
+        "total_collisions": 1,
+        "colliding_gates": [
+          4
+        ],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.698897853253224,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6872169054158275,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6872682882736101,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          1
+        ],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6977088912382118,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6984052965095424,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.3569795821858974,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 3,
+        "total_collisions": 1,
+        "colliding_gates": [
+          3
+        ],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6981109986797595,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6965178548509326,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6806786220782537,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 3,
+        "total_collisions": 1,
+        "colliding_gates": [
+          3
+        ],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.688442656633304,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 2,
+        "total_collisions": 1,
+        "colliding_gates": [
+          2
+        ],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6922530905243939,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 3,
+        "total_collisions": 1,
+        "colliding_gates": [
+          3
+        ],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6777304556695745,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          0
+        ],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.12049868345196356,
+        "gate0_collision": true,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6968223583999993,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 2,
+        "total_collisions": 1,
+        "colliding_gates": [
+          2
+        ],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6985017267423403,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6956504045567509,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6280644650201238,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6967635867838432,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": true,
+        "first_failure": null,
+        "first_fail_gate": null,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 5,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "gate0_clearance_m": 0.6949018917472426,
+        "gate0_collision": false,
+        "gate0_passed": true
+      }
+    ],
+    "visual_full_ml (Baseline)": [
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 3,
+        "colliding_gates": [
+          0,
+          1,
+          4
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          3
+        ],
+        "gate0_clearance_m": 0.0,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          1
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.1578868353351635,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 4,
+        "colliding_gates": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          1,
+          4
+        ],
+        "gate0_clearance_m": 0.13527761680468284,
+        "gate0_collision": true,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          2,
+          4
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          2,
+          3
+        ],
+        "gate0_clearance_m": 2.133961776213846,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          1,
+          2
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          1
+        ],
+        "gate0_clearance_m": 0.42144244446531376,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 1.0997623631121718,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          1
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          1
+        ],
+        "gate0_clearance_m": 3.036214997510153,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          0
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.0,
+        "gate0_collision": true,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 3,
+        "colliding_gates": [
+          1,
+          2,
+          3
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          1,
+          3
+        ],
+        "gate0_clearance_m": 0.21904784572246142,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          3,
+          4
+        ],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 2.165347544908862,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          2
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          2
+        ],
+        "gate0_clearance_m": 3.500569450919461,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 3,
+        "colliding_gates": [
+          2,
+          3,
+          4
+        ],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 1.9824006219167511,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          1,
+          4
+        ],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 3.3238417424660742,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 0.713692358395267,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 0.7778841148120349,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          0
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          1
+        ],
+        "gate0_clearance_m": 0.011861510951175866,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          2
+        ],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 2.8654541443969723,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 4,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.2780299994126347,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 3,
+        "total_collisions": 2,
+        "colliding_gates": [
+          3,
+          4
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          1,
+          2
+        ],
+        "gate0_clearance_m": 0.19477757528152823,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          1
+        ],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 1.4441395772157612,
+        "gate0_collision": false,
+        "gate0_passed": false
+      }
+    ],
+    "visual_full_ml (Lead-In)": [
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          4
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.32133877010619194,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          1
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.5310032554534956,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 3,
+        "colliding_gates": [
+          0,
+          2,
+          4
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          4
+        ],
+        "gate0_clearance_m": 0.0,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          2,
+          4
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          2,
+          3
+        ],
+        "gate0_clearance_m": 2.292128084925764,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 1,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.5508438818495286,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 1,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.5557965920842334,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          1
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          1
+        ],
+        "gate0_clearance_m": 3.036214997510153,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          0
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.0,
+        "gate0_collision": true,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 3,
+        "colliding_gates": [
+          1,
+          2,
+          3
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          1,
+          3
+        ],
+        "gate0_clearance_m": 0.47966127540605613,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          3,
+          4
+        ],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 1.1412592959607435,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          2
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          2
+        ],
+        "gate0_clearance_m": 1.8481722267101588,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 3,
+        "colliding_gates": [
+          2,
+          3,
+          4
+        ],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 0.868699165058251,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          1,
+          4
+        ],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 3.5537216372115106,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 1,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.6233972302669684,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          0
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.018716597996485125,
+        "gate0_collision": true,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 2,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          1
+        ],
+        "gate0_clearance_m": 0.6524328874358531,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          2
+        ],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 1.0088341254428943,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 1,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.2780299994126347,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 3,
+        "total_collisions": 2,
+        "colliding_gates": [
+          3,
+          4
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          0,
+          1,
+          2
+        ],
+        "gate0_clearance_m": 0.5686716564139227,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          1
+        ],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 0.9212226756157835,
+        "gate0_collision": false,
+        "gate0_passed": false
+      }
+    ],
+    "visual_hybrid (Baseline)": [
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 4,
+        "colliding_gates": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.39590315855694813,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          0,
+          1
+        ],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 0.056198739771867665,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 2,
+        "passed_gates": [
+          2,
+          4
+        ],
+        "gate0_clearance_m": 0.963488879632408,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          3
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          2,
+          3
+        ],
+        "gate0_clearance_m": 2.178365949011603,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 3,
+        "colliding_gates": [
+          0,
+          1,
+          2
+        ],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 0.0,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          3
+        ],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 0.3262970509500048,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          1,
+          4
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          3
+        ],
+        "gate0_clearance_m": 3.3568070534902645,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          4
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.2010867210137644,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          0,
+          3
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          1
+        ],
+        "gate0_clearance_m": 0.0,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          3
+        ],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 2.525774538356386,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 2,
+        "passed_gates": [
+          1,
+          2
+        ],
+        "gate0_clearance_m": 3.111470689510257,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          1,
+          4
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          3
+        ],
+        "gate0_clearance_m": 2.3853147810398405,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          2,
+          4
+        ],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 3.8965653454198406,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 2.9629154403627775,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          0
+        ],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 0.030891121094542506,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          0,
+          1
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          1
+        ],
+        "gate0_clearance_m": 0.0,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          1,
+          3
+        ],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 4.0341164737235635,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 3,
+        "colliding_gates": [
+          0,
+          1,
+          4
+        ],
+        "total_passages": 3,
+        "passed_gates": [
+          1,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.14579832915643393,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 2,
+        "total_collisions": 2,
+        "colliding_gates": [
+          2,
+          4
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          1
+        ],
+        "gate0_clearance_m": 0.40741729235949475,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          2
+        ],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 0.8285570364864205,
+        "gate0_collision": false,
+        "gate0_passed": false
+      }
+    ],
+    "visual_hybrid (Lead-In)": [
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 4,
+        "colliding_gates": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.32133689976796814,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          1
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.1588350718463334,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          0
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          2,
+          4
+        ],
+        "gate0_clearance_m": 0.0,
+        "gate0_collision": true,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          3
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          2,
+          3
+        ],
+        "gate0_clearance_m": 2.532211962720728,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 2,
+        "colliding_gates": [
+          1,
+          2
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.16572980082380004,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          3
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.5557946953224749,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          1,
+          4
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          3
+        ],
+        "gate0_clearance_m": 3.3549536394428303,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          4
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.6798889445580444,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          0,
+          3
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          1
+        ],
+        "gate0_clearance_m": 0.14499849884252994,
+        "gate0_collision": true,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          3
+        ],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 1.1412765196801127,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 2,
+        "passed_gates": [
+          1,
+          2
+        ],
+        "gate0_clearance_m": 1.8481722267101588,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          1,
+          4
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          3
+        ],
+        "gate0_clearance_m": 0.868699165058251,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          2,
+          4
+        ],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 3.553726401957118,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 1,
+        "total_collisions": 0,
+        "colliding_gates": [],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.623404835400549,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          0
+        ],
+        "total_passages": 1,
+        "passed_gates": [
+          0
+        ],
+        "gate0_clearance_m": 0.0,
+        "gate0_collision": true,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 1,
+        "colliding_gates": [
+          1
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          1
+        ],
+        "gate0_clearance_m": 0.6524457001338483,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 2,
+        "colliding_gates": [
+          1,
+          3
+        ],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 1.0088341254428943,
+        "gate0_collision": false,
+        "gate0_passed": false
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 1,
+        "total_collisions": 2,
+        "colliding_gates": [
+          1,
+          4
+        ],
+        "total_passages": 4,
+        "passed_gates": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "gate0_clearance_m": 0.3220134348561093,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "collision",
+        "first_fail_gate": 2,
+        "total_collisions": 2,
+        "colliding_gates": [
+          2,
+          4
+        ],
+        "total_passages": 2,
+        "passed_gates": [
+          0,
+          1
+        ],
+        "gate0_clearance_m": 0.5686544452704346,
+        "gate0_collision": false,
+        "gate0_passed": true
+      },
+      {
+        "complete_lap_success": false,
+        "first_failure": "missed_passage",
+        "first_fail_gate": 0,
+        "total_collisions": 1,
+        "colliding_gates": [
+          2
+        ],
+        "total_passages": 0,
+        "passed_gates": [],
+        "gate0_clearance_m": 0.7205005767750168,
+        "gate0_collision": false,
+        "gate0_passed": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "trajectory_refiner_net": {
+    "best_val_loss": 22.385971069335938,
+    "final_train_loss": 20.647530122236773,
+    "epochs_trained": 100,
+    "training_time": 76.17849445343018
+  },
+  "gate_pose_net": {
+    "best_val_loss": 0.1963406945578754,
+    "final_train_loss": 0.04926838985160936,
+    "epochs_trained": 100,
+    "training_time": 267.8087091445923,
+    "best_epoch": 55
+  }
+}

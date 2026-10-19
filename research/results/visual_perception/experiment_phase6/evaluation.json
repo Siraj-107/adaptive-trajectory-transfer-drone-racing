@@ -1,0 +1,224 @@
+{
+  "config": {
+    "num_tracks": 20,
+    "seed_start": 500000,
+    "levels": [
+      "small",
+      "medium",
+      "large"
+    ],
+    "out_dir": "results/visual_perception/experiment_phase6"
+  },
+  "levels": {
+    "small": {
+      "minsnap_replan (Oracle)": {
+        "n": 20,
+        "gate_pass_rate": 1.0,
+        "complete_lap_success": 0.65,
+        "collision_rate": 0.35,
+        "safety_rate": 0.65,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 7.843137254901962,
+        "max_acceleration": 11.678312765348597,
+        "inference_time_ms_mean": 32.57796997204423,
+        "inference_time_ms_median": 32.034299918450415
+      },
+      "visual_hybrid (Phase 5 Nominal)": {
+        "n": 20,
+        "gate_pass_rate": 0.95,
+        "complete_lap_success": 0.6,
+        "collision_rate": 0.3,
+        "safety_rate": 0.6,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 5.809177854150843,
+        "max_acceleration": 13.025214772090784,
+        "inference_time_ms_mean": 301.76547003211454,
+        "inference_time_ms_median": 284.94340006727725,
+        "visibility_rate": 1.0,
+        "mean_captures_per_track": 5.0
+      },
+      "visual_hybrid (Phase 6 Search)": {
+        "n": 20,
+        "gate_pass_rate": 0.95,
+        "complete_lap_success": 0.6,
+        "collision_rate": 0.3,
+        "safety_rate": 0.6,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 5.809177854150843,
+        "max_acceleration": 13.025214772090784,
+        "inference_time_ms_mean": 303.8376099895686,
+        "inference_time_ms_median": 292.8893999196589,
+        "visibility_rate": 1.0,
+        "mean_captures_per_track": 5.0
+      },
+      "visual_full_ml (Phase 5 Nominal)": {
+        "n": 20,
+        "gate_pass_rate": 0.93,
+        "complete_lap_success": 0.45,
+        "collision_rate": 0.5,
+        "safety_rate": 0.45,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 6.539665680863069,
+        "max_acceleration": 13.267447144666598,
+        "inference_time_ms_mean": 289.5141249988228,
+        "inference_time_ms_median": 295.39400001522154,
+        "visibility_rate": 1.0,
+        "mean_captures_per_track": 5.0
+      },
+      "visual_full_ml (Phase 6 Search)": {
+        "n": 20,
+        "gate_pass_rate": 0.93,
+        "complete_lap_success": 0.45,
+        "collision_rate": 0.5,
+        "safety_rate": 0.45,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 6.539665680863069,
+        "max_acceleration": 13.267447144666598,
+        "inference_time_ms_mean": 313.77907501300797,
+        "inference_time_ms_median": 300.44909997377545,
+        "visibility_rate": 1.0,
+        "mean_captures_per_track": 5.0
+      }
+    },
+    "medium": {
+      "minsnap_replan (Oracle)": {
+        "n": 20,
+        "gate_pass_rate": 1.0,
+        "complete_lap_success": 0.7,
+        "collision_rate": 0.3,
+        "safety_rate": 0.6,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 7.3333608392692495,
+        "max_acceleration": 12.520726917458777,
+        "inference_time_ms_mean": 33.06620499351993,
+        "inference_time_ms_median": 32.39415003918111
+      },
+      "visual_hybrid (Phase 5 Nominal)": {
+        "n": 20,
+        "gate_pass_rate": 0.9,
+        "complete_lap_success": 0.4,
+        "collision_rate": 0.55,
+        "safety_rate": 0.35,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 7.54921249884501,
+        "max_acceleration": 13.502592842814845,
+        "inference_time_ms_mean": 282.6808899990283,
+        "inference_time_ms_median": 275.04109987057745,
+        "visibility_rate": 0.99,
+        "mean_captures_per_track": 5.0
+      },
+      "visual_hybrid (Phase 6 Search)": {
+        "n": 20,
+        "gate_pass_rate": 0.9099999999999999,
+        "complete_lap_success": 0.4,
+        "collision_rate": 0.55,
+        "safety_rate": 0.35,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 7.54921249884501,
+        "max_acceleration": 13.502592842814845,
+        "inference_time_ms_mean": 294.28625501459464,
+        "inference_time_ms_median": 290.5346999177709,
+        "visibility_rate": 1.0,
+        "mean_captures_per_track": 5.15
+      },
+      "visual_full_ml (Phase 5 Nominal)": {
+        "n": 20,
+        "gate_pass_rate": 0.8800000000000001,
+        "complete_lap_success": 0.5,
+        "collision_rate": 0.4,
+        "safety_rate": 0.45,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 6.629728960709492,
+        "max_acceleration": 14.327417175180258,
+        "inference_time_ms_mean": 305.865585047286,
+        "inference_time_ms_median": 293.26469998341054,
+        "visibility_rate": 0.99,
+        "mean_captures_per_track": 5.0
+      },
+      "visual_full_ml (Phase 6 Search)": {
+        "n": 20,
+        "gate_pass_rate": 0.89,
+        "complete_lap_success": 0.5,
+        "collision_rate": 0.4,
+        "safety_rate": 0.45,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 6.629728960709492,
+        "max_acceleration": 14.327417175180258,
+        "inference_time_ms_mean": 300.3353900508955,
+        "inference_time_ms_median": 296.2656000163406,
+        "visibility_rate": 1.0,
+        "mean_captures_per_track": 5.15
+      }
+    },
+    "large": {
+      "minsnap_replan (Oracle)": {
+        "n": 20,
+        "gate_pass_rate": 1.0,
+        "complete_lap_success": 0.65,
+        "collision_rate": 0.35,
+        "safety_rate": 0.2,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 7.843137254901961,
+        "max_acceleration": 10.944861984907943,
+        "inference_time_ms_mean": 37.21512000774965,
+        "inference_time_ms_median": 33.046600059606135
+      },
+      "visual_hybrid (Phase 5 Nominal)": {
+        "n": 20,
+        "gate_pass_rate": 0.5000000000000001,
+        "complete_lap_success": 0.05,
+        "collision_rate": 0.6,
+        "safety_rate": 0.05,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 5.753624484726118,
+        "max_acceleration": 13.953935849437705,
+        "inference_time_ms_mean": 252.14306497946382,
+        "inference_time_ms_median": 244.63809991721064,
+        "visibility_rate": 0.76,
+        "mean_captures_per_track": 5.0
+      },
+      "visual_hybrid (Phase 6 Search)": {
+        "n": 20,
+        "gate_pass_rate": 0.52,
+        "complete_lap_success": 0.1,
+        "collision_rate": 0.7,
+        "safety_rate": 0.05,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 6.577127829668744,
+        "max_acceleration": 13.824026480101105,
+        "inference_time_ms_mean": 339.13239497924224,
+        "inference_time_ms_median": 331.7496000090614,
+        "visibility_rate": 0.98,
+        "mean_captures_per_track": 16.1
+      },
+      "visual_full_ml (Phase 5 Nominal)": {
+        "n": 20,
+        "gate_pass_rate": 0.4900000000000001,
+        "complete_lap_success": 0.0,
+        "collision_rate": 0.75,
+        "safety_rate": 0.0,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 6.195574742717081,
+        "max_acceleration": 13.332183933244632,
+        "inference_time_ms_mean": 263.2743850001134,
+        "inference_time_ms_median": 267.16335001401603,
+        "visibility_rate": 0.76,
+        "mean_captures_per_track": 5.0
+      },
+      "visual_full_ml (Phase 6 Search)": {
+        "n": 20,
+        "gate_pass_rate": 0.55,
+        "complete_lap_success": 0.05,
+        "collision_rate": 0.85,
+        "safety_rate": 0.0,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 7.269574102371003,
+        "max_acceleration": 13.79804437431319,
+        "inference_time_ms_mean": 338.16894500050694,
+        "inference_time_ms_median": 325.6739998469129,
+        "visibility_rate": 0.98,
+        "mean_captures_per_track": 16.1
+      }
+    }
+  }
+}

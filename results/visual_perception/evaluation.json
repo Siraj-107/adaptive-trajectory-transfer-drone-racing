@@ -1,0 +1,441 @@
+{
+  "config": {
+    "num_tracks": 20,
+    "seed_start": 500000,
+    "levels": [
+      "small",
+      "medium",
+      "large"
+    ],
+    "visual_ckpt": "checkpoints/gate_pose_net_dronecam.pt",
+    "out": "results/visual_perception/evaluation.json"
+  },
+  "levels": {
+    "small": {
+      "perception": {
+        "gates": 100,
+        "accepted_rate": 1.0,
+        "fallback_rate": 0.0,
+        "pos_err_mean_m": 0.22025156996018136,
+        "pos_err_median_m": 0.15539635684342798,
+        "prior_only_pos_err_mean_m": 0.7932513840113065,
+        "normal_err_mean_deg": 11.564025411041037,
+        "prior_only_normal_err_mean_deg": 6.47590617073848,
+        "sym_rot_err_mean_deg": 16.521680646782567,
+        "raw_rot_err_mean_deg": 16.521680646782567,
+        "pos_err_mean_m_accepted_only": 0.22025156996018136
+      },
+      "task": {
+        "replay": {
+          "n": 20,
+          "gate_pass_rate": 0.39,
+          "complete_lap_success": 0.0,
+          "collision_rate": 0.85,
+          "safety_rate": 0.0,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.690445584241465,
+          "max_acceleration": 14.417531718569782
+        },
+        "geometric_only": {
+          "n": 20,
+          "gate_pass_rate": 0.99,
+          "complete_lap_success": 0.7,
+          "collision_rate": 0.3,
+          "safety_rate": 0.7,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.637227138844555,
+          "max_acceleration": 14.576366063448805
+        },
+        "gt_displacement": {
+          "n": 20,
+          "gate_pass_rate": 0.9400000000000001,
+          "complete_lap_success": 0.4,
+          "collision_rate": 0.6,
+          "safety_rate": 0.4,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.843137254901961,
+          "max_acceleration": 14.044980125163699
+        },
+        "hybrid": {
+          "n": 20,
+          "gate_pass_rate": 0.9800000000000001,
+          "complete_lap_success": 0.6,
+          "collision_rate": 0.4,
+          "safety_rate": 0.6,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.4506985940864245,
+          "max_acceleration": 14.407413276606905
+        },
+        "full_ml": {
+          "n": 20,
+          "gate_pass_rate": 0.93,
+          "complete_lap_success": 0.15,
+          "collision_rate": 0.85,
+          "safety_rate": 0.15,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.8431372549019605,
+          "max_acceleration": 14.086294183146437
+        },
+        "minsnap_replan": {
+          "n": 20,
+          "gate_pass_rate": 1.0,
+          "complete_lap_success": 0.65,
+          "collision_rate": 0.35,
+          "safety_rate": 0.65,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.232671263910173,
+          "max_acceleration": 11.678312765348597
+        },
+        "visual_geometric_only": {
+          "n": 20,
+          "gate_pass_rate": 0.6500000000000001,
+          "complete_lap_success": 0.0,
+          "collision_rate": 0.95,
+          "safety_rate": 0.0,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.8431372549019605,
+          "max_acceleration": 13.296758197183115
+        },
+        "visual_hybrid": {
+          "n": 20,
+          "gate_pass_rate": 0.62,
+          "complete_lap_success": 0.0,
+          "collision_rate": 0.9,
+          "safety_rate": 0.0,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.8431372549019605,
+          "max_acceleration": 14.378950175490495
+        },
+        "visual_full_ml": {
+          "n": 20,
+          "gate_pass_rate": 0.6399999999999999,
+          "complete_lap_success": 0.05,
+          "collision_rate": 0.95,
+          "safety_rate": 0.05,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.843137254901962,
+          "max_acceleration": 13.987220593863498
+        },
+        "visual_no_refiner": {
+          "n": 20,
+          "gate_pass_rate": 0.6300000000000001,
+          "complete_lap_success": 0.05,
+          "collision_rate": 0.95,
+          "safety_rate": 0.05,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.84313725490196,
+          "max_acceleration": 14.231931404640502
+        },
+        "control_no_images": {
+          "n": 20,
+          "gate_pass_rate": 0.25,
+          "complete_lap_success": 0.0,
+          "collision_rate": 1.0,
+          "safety_rate": 0.0,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.843137254901961,
+          "max_acceleration": 14.280392243934351
+        }
+      },
+      "latency_ms": {
+        "camera_render_per_track": 27.472205029334873,
+        "perception_per_track": 179.8908300115727,
+        "visual_geometric_only_total_adapt": 1966.7368850205094,
+        "visual_hybrid_total_adapt": 1629.3719149776734,
+        "visual_full_ml_total_adapt": 1683.8664900162257,
+        "visual_no_refiner_total_adapt": 1626.5459900023416,
+        "control_no_images_total_adapt": 1277.5391199975275,
+        "replay_gt_pose": 0.0006500049494206905,
+        "geometric_only_gt_pose": 1450.1981800305657,
+        "gt_displacement_gt_pose": 1349.165975023061,
+        "hybrid_gt_pose": 1483.2255299785174,
+        "full_ml_gt_pose": 1731.0210500028916,
+        "minsnap_replan_gt_pose": 56.90707499161363
+      }
+    },
+    "medium": {
+      "perception": {
+        "gates": 100,
+        "accepted_rate": 0.99,
+        "fallback_rate": 0.01,
+        "pos_err_mean_m": 0.3360989253663563,
+        "pos_err_median_m": 0.24052374992184597,
+        "prior_only_pos_err_mean_m": 1.5865027680226131,
+        "normal_err_mean_deg": 17.085127951327653,
+        "prior_only_normal_err_mean_deg": 19.40403413384634,
+        "sym_rot_err_mean_deg": 23.592695015506134,
+        "raw_rot_err_mean_deg": 25.132659901568392,
+        "pos_err_mean_m_accepted_only": 0.31308720405045803
+      },
+      "task": {
+        "replay": {
+          "n": 20,
+          "gate_pass_rate": 0.07999999999999999,
+          "complete_lap_success": 0.0,
+          "collision_rate": 0.85,
+          "safety_rate": 0.0,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.690445584241465,
+          "max_acceleration": 14.417531718569782
+        },
+        "geometric_only": {
+          "n": 20,
+          "gate_pass_rate": 0.95,
+          "complete_lap_success": 0.25,
+          "collision_rate": 0.7,
+          "safety_rate": 0.25,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.8431372549019605,
+          "max_acceleration": 14.16844502456033
+        },
+        "gt_displacement": {
+          "n": 20,
+          "gate_pass_rate": 0.9099999999999999,
+          "complete_lap_success": 0.3,
+          "collision_rate": 0.7,
+          "safety_rate": 0.3,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.398037328831889,
+          "max_acceleration": 14.108585579450573
+        },
+        "hybrid": {
+          "n": 20,
+          "gate_pass_rate": 0.9099999999999999,
+          "complete_lap_success": 0.05,
+          "collision_rate": 0.95,
+          "safety_rate": 0.05,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.8431372549019605,
+          "max_acceleration": 14.244192296486034
+        },
+        "full_ml": {
+          "n": 20,
+          "gate_pass_rate": 0.8800000000000001,
+          "complete_lap_success": 0.2,
+          "collision_rate": 0.8,
+          "safety_rate": 0.2,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.8431372549019605,
+          "max_acceleration": 14.085001934207446
+        },
+        "minsnap_replan": {
+          "n": 20,
+          "gate_pass_rate": 1.0,
+          "complete_lap_success": 0.7,
+          "collision_rate": 0.3,
+          "safety_rate": 0.65,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.3333608392692495,
+          "max_acceleration": 12.520726917458777
+        },
+        "visual_geometric_only": {
+          "n": 20,
+          "gate_pass_rate": 0.47000000000000003,
+          "complete_lap_success": 0.0,
+          "collision_rate": 1.0,
+          "safety_rate": 0.0,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.0512276372495615,
+          "max_acceleration": 14.338862106813245
+        },
+        "visual_hybrid": {
+          "n": 20,
+          "gate_pass_rate": 0.51,
+          "complete_lap_success": 0.0,
+          "collision_rate": 0.95,
+          "safety_rate": 0.0,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 6.9305698451154765,
+          "max_acceleration": 14.167092434254773
+        },
+        "visual_full_ml": {
+          "n": 20,
+          "gate_pass_rate": 0.33,
+          "complete_lap_success": 0.0,
+          "collision_rate": 1.0,
+          "safety_rate": 0.0,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.8431372549019605,
+          "max_acceleration": 14.48394208592799
+        },
+        "visual_no_refiner": {
+          "n": 20,
+          "gate_pass_rate": 0.39999999999999997,
+          "complete_lap_success": 0.0,
+          "collision_rate": 1.0,
+          "safety_rate": 0.0,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.843137254901961,
+          "max_acceleration": 14.349083499734938
+        },
+        "control_no_images": {
+          "n": 20,
+          "gate_pass_rate": 0.06,
+          "complete_lap_success": 0.0,
+          "collision_rate": 0.9,
+          "safety_rate": 0.0,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.843137254901961,
+          "max_acceleration": 14.280392243934351
+        }
+      },
+      "latency_ms": {
+        "camera_render_per_track": 18.71532502118498,
+        "perception_per_track": 224.13594000972807,
+        "visual_geometric_only_total_adapt": 1446.4182199793868,
+        "visual_hybrid_total_adapt": 1454.636260017287,
+        "visual_full_ml_total_adapt": 1678.0650599626824,
+        "visual_no_refiner_total_adapt": 1647.4493750254624,
+        "control_no_images_total_adapt": 1186.4130849717185,
+        "replay_gt_pose": 0.0006899936124682426,
+        "geometric_only_gt_pose": 1441.0868200007826,
+        "gt_displacement_gt_pose": 1378.1361400499009,
+        "hybrid_gt_pose": 1203.5603850032203,
+        "full_ml_gt_pose": 1387.0501249912195,
+        "minsnap_replan_gt_pose": 40.15269997762516
+      }
+    },
+    "large": {
+      "perception": {
+        "gates": 100,
+        "accepted_rate": 0.76,
+        "fallback_rate": 0.24000000000000005,
+        "pos_err_mean_m": 1.4239111838305154,
+        "pos_err_median_m": 0.43784529460498717,
+        "prior_only_pos_err_mean_m": 3.173005536045226,
+        "normal_err_mean_deg": 33.077879478344464,
+        "prior_only_normal_err_mean_deg": 38.415242330354225,
+        "sym_rot_err_mean_deg": 39.621246610588834,
+        "raw_rot_err_mean_deg": 45.87602520433701,
+        "pos_err_mean_m_accepted_only": 0.5569071294802518
+      },
+      "task": {
+        "replay": {
+          "n": 20,
+          "gate_pass_rate": 0.01,
+          "complete_lap_success": 0.0,
+          "collision_rate": 0.45,
+          "safety_rate": 0.0,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.690445584241465,
+          "max_acceleration": 14.417531718569782
+        },
+        "geometric_only": {
+          "n": 20,
+          "gate_pass_rate": 0.39,
+          "complete_lap_success": 0.0,
+          "collision_rate": 0.7,
+          "safety_rate": 0.0,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.843137254901961,
+          "max_acceleration": 14.269745659533804
+        },
+        "gt_displacement": {
+          "n": 20,
+          "gate_pass_rate": 0.43000000000000005,
+          "complete_lap_success": 0.1,
+          "collision_rate": 0.6,
+          "safety_rate": 0.1,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.419562561260262,
+          "max_acceleration": 14.265720667566656
+        },
+        "hybrid": {
+          "n": 20,
+          "gate_pass_rate": 0.4,
+          "complete_lap_success": 0.0,
+          "collision_rate": 0.85,
+          "safety_rate": 0.0,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.843137254901962,
+          "max_acceleration": 13.924568464570887
+        },
+        "full_ml": {
+          "n": 20,
+          "gate_pass_rate": 0.41000000000000003,
+          "complete_lap_success": 0.05,
+          "collision_rate": 0.6,
+          "safety_rate": 0.05,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.456210926417431,
+          "max_acceleration": 14.684296831254619
+        },
+        "minsnap_replan": {
+          "n": 20,
+          "gate_pass_rate": 1.0,
+          "complete_lap_success": 0.6,
+          "collision_rate": 0.4,
+          "safety_rate": 0.25,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.843137254901962,
+          "max_acceleration": 11.227187632966865
+        },
+        "visual_geometric_only": {
+          "n": 20,
+          "gate_pass_rate": 0.23000000000000004,
+          "complete_lap_success": 0.0,
+          "collision_rate": 0.7,
+          "safety_rate": 0.0,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.8431372549019605,
+          "max_acceleration": 14.293730781959159
+        },
+        "visual_hybrid": {
+          "n": 20,
+          "gate_pass_rate": 0.17,
+          "complete_lap_success": 0.0,
+          "collision_rate": 0.85,
+          "safety_rate": 0.0,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.8431372549019605,
+          "max_acceleration": 14.299310590498408
+        },
+        "visual_full_ml": {
+          "n": 20,
+          "gate_pass_rate": 0.21999999999999997,
+          "complete_lap_success": 0.0,
+          "collision_rate": 0.8,
+          "safety_rate": 0.0,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.06231752398109,
+          "max_acceleration": 14.750419203892399
+        },
+        "visual_no_refiner": {
+          "n": 20,
+          "gate_pass_rate": 0.21000000000000002,
+          "complete_lap_success": 0.0,
+          "collision_rate": 0.8,
+          "safety_rate": 0.0,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 6.920741885221025,
+          "max_acceleration": 14.846344895426363
+        },
+        "control_no_images": {
+          "n": 20,
+          "gate_pass_rate": 0.02,
+          "complete_lap_success": 0.0,
+          "collision_rate": 0.55,
+          "safety_rate": 0.0,
+          "dynamic_feasibility_rate": 1.0,
+          "max_velocity": 7.843137254901961,
+          "max_acceleration": 14.280392243934351
+        }
+      },
+      "latency_ms": {
+        "camera_render_per_track": 15.74282000074163,
+        "perception_per_track": 241.8810700182803,
+        "visual_geometric_only_total_adapt": 1277.363759977743,
+        "visual_hybrid_total_adapt": 1457.356475025881,
+        "visual_full_ml_total_adapt": 1489.9901050026529,
+        "visual_no_refiner_total_adapt": 1340.6924600247294,
+        "control_no_images_total_adapt": 1163.5577300214209,
+        "replay_gt_pose": 0.0007449998520314693,
+        "geometric_only_gt_pose": 1146.00440999493,
+        "gt_displacement_gt_pose": 1122.9042200022377,
+        "hybrid_gt_pose": 1263.0466099944897,
+        "full_ml_gt_pose": 1240.3733050217852,
+        "minsnap_replan_gt_pose": 12.185560003854334
+      }
+    }
+  }
+}

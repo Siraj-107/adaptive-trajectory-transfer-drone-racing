@@ -1,0 +1,66 @@
+# ============================================================
+# Git Ignore Rules — Adaptive Trajectory Transfer Drone Racing
+# ============================================================
+
+# --- Byte-compiled / optimized / Python caches ---
+__pycache__/
+*.py[cod]
+*.class
+*.so
+
+# --- Testing & Coverage artifacts ---
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# --- Virtual Environments ---
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# --- IDE & Operating System files ---
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+*.tmp
+*.bak
+
+# --- Secrets & Environment Configurations ---
+.env
+.env.*
+*.key
+*.pem
+*.cert
+secrets.yaml
+credentials.json
+
+# --- TensorBoard & Host Runtime Event Logs ---
+# These contain machine hostnames and runtime event streams (0.23 MB)
+logs/
+*.tfevents.*
+
+# --- PyBullet temporary state ---
+.bullet/
+*.bullet
+
+# --- Training Optimizer States & Checkpoint Duplicates ---
+# Optimizer states (Adam momentums) are 50+ MB total and only used to resume training
+checkpoints/*_optimizer.pt
+checkpoints/*_last.pt
+
+# --- Large Datasets (> 100 MB exceeds GitHub push limits) ---
+# Regenerable deterministically via scripts/generate_dataset.py
+data/*.h5
+!data/dataset_report.json
+!data/split_metadata.json

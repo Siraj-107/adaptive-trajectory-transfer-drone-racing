@@ -1,0 +1,16 @@
+{
+  "spatial_pool": 4,
+  "backbone": "resnet18",
+  "train_samples": 6000,
+  "val_samples": 1500,
+  "val_metrics": {
+    "pos_err_mean_m": 0.5692494511604309,
+    "pos_err_median_m": 0.24499079585075378,
+    "lateral_xy_err_mean_m": 0.404166579246521,
+    "rot_err_mean_deg": 30.499210634961667,
+    "rot_err_median_deg": 23.218250361744524,
+    "rot_err_p90_deg": 59.08977804770761,
+    "mean_pose_baseline_pos_err_m": 1.9790198802947998
+  },
+  "note": "backbone init from gate_pose_net.pt; head trained on drone-view renders with spatial_pool"
+}

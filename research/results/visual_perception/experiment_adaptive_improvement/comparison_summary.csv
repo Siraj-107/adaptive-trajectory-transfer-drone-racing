@@ -1,0 +1,13 @@
+level,method,complete_lap_success,gate_pass_rate,collision_rate,safety_rate,dyn_feasibility,mean_time_ms
+small,oracle_minsnap,0.6500,1.0000,0.3500,0.6500,1.0000,49.38
+small,baseline_nominal,0.6000,0.9500,0.3000,0.6000,1.0000,398.27
+small,improved_nominal,0.6000,0.9400,0.2500,0.6000,1.0000,374.64
+small,improved_active_search,0.6000,0.9400,0.2500,0.6000,1.0000,413.06
+medium,oracle_minsnap,0.7000,1.0000,0.3000,0.6000,1.0000,46.56
+medium,baseline_nominal,0.4000,0.9000,0.5500,0.3500,1.0000,354.70
+medium,improved_nominal,0.4000,0.8900,0.5500,0.3500,1.0000,361.24
+medium,improved_active_search,0.4000,0.9000,0.5500,0.3500,1.0000,391.24
+large,oracle_minsnap,0.6500,1.0000,0.3500,0.2000,1.0000,53.08
+large,baseline_nominal,0.0500,0.5000,0.6000,0.0500,1.0000,326.92
+large,improved_nominal,0.0500,0.5200,0.5000,0.0500,1.0000,322.45
+large,improved_active_search,0.1000,0.5900,0.6500,0.0500,1.0000,425.97

@@ -1,0 +1,185 @@
+{
+  "config": {
+    "num_tracks": 20,
+    "seed_start": 500000,
+    "levels": [
+      "small",
+      "medium",
+      "large"
+    ],
+    "out_dir": "results/visual_perception/experiment_leadin"
+  },
+  "levels": {
+    "small": {
+      "minsnap_replan (Oracle)": {
+        "n": 20,
+        "gate_pass_rate": 1.0,
+        "complete_lap_success": 0.65,
+        "collision_rate": 0.35,
+        "safety_rate": 0.65,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 7.232671263910173,
+        "max_acceleration": 11.678312765348597,
+        "inference_time_ms_mean": 27.17854002257809
+      },
+      "visual_full_ml (Baseline)": {
+        "n": 20,
+        "gate_pass_rate": 0.6399999999999999,
+        "complete_lap_success": 0.05,
+        "collision_rate": 0.95,
+        "safety_rate": 0.05,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 7.843137254901962,
+        "max_acceleration": 13.987220593863498,
+        "inference_time_ms_mean": 1270.8418749971315
+      },
+      "visual_full_ml (Lead-In)": {
+        "n": 20,
+        "gate_pass_rate": 0.68,
+        "complete_lap_success": 0.05,
+        "collision_rate": 0.95,
+        "safety_rate": 0.05,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 6.3126883749256955,
+        "max_acceleration": 13.972713619779197,
+        "inference_time_ms_mean": 2583.4047899814323
+      },
+      "visual_hybrid (Baseline)": {
+        "n": 20,
+        "gate_pass_rate": 0.62,
+        "complete_lap_success": 0.0,
+        "collision_rate": 0.9,
+        "safety_rate": 0.0,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 7.8431372549019605,
+        "max_acceleration": 14.378950175490495,
+        "inference_time_ms_mean": 1303.7710050004534
+      },
+      "visual_hybrid (Lead-In)": {
+        "n": 20,
+        "gate_pass_rate": 0.6500000000000001,
+        "complete_lap_success": 0.05,
+        "collision_rate": 0.85,
+        "safety_rate": 0.05,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 5.320777151542886,
+        "max_acceleration": 13.391707174971096,
+        "inference_time_ms_mean": 2302.47345501557
+      }
+    },
+    "medium": {
+      "minsnap_replan (Oracle)": {
+        "n": 20,
+        "gate_pass_rate": 1.0,
+        "complete_lap_success": 0.7,
+        "collision_rate": 0.3,
+        "safety_rate": 0.65,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 7.3333608392692495,
+        "max_acceleration": 12.520726917458777,
+        "inference_time_ms_mean": 35.24558998178691
+      },
+      "visual_full_ml (Baseline)": {
+        "n": 20,
+        "gate_pass_rate": 0.33,
+        "complete_lap_success": 0.0,
+        "collision_rate": 1.0,
+        "safety_rate": 0.0,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 7.8431372549019605,
+        "max_acceleration": 14.48394208592799,
+        "inference_time_ms_mean": 1226.593380025588
+      },
+      "visual_full_ml (Lead-In)": {
+        "n": 20,
+        "gate_pass_rate": 0.45,
+        "complete_lap_success": 0.0,
+        "collision_rate": 1.0,
+        "safety_rate": 0.0,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 7.1337263503703054,
+        "max_acceleration": 14.48394208592799,
+        "inference_time_ms_mean": 2338.281170022674
+      },
+      "visual_hybrid (Baseline)": {
+        "n": 20,
+        "gate_pass_rate": 0.51,
+        "complete_lap_success": 0.0,
+        "collision_rate": 0.95,
+        "safety_rate": 0.0,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 6.9305698451154765,
+        "max_acceleration": 14.167092434254773,
+        "inference_time_ms_mean": 1207.7229549991898
+      },
+      "visual_hybrid (Lead-In)": {
+        "n": 20,
+        "gate_pass_rate": 0.5900000000000001,
+        "complete_lap_success": 0.0,
+        "collision_rate": 0.9,
+        "safety_rate": 0.0,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 6.0614783570333755,
+        "max_acceleration": 14.25142082413345,
+        "inference_time_ms_mean": 2387.819819978904
+      }
+    },
+    "large": {
+      "minsnap_replan (Oracle)": {
+        "n": 20,
+        "gate_pass_rate": 1.0,
+        "complete_lap_success": 0.6,
+        "collision_rate": 0.4,
+        "safety_rate": 0.25,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 7.843137254901962,
+        "max_acceleration": 11.227187632966865,
+        "inference_time_ms_mean": 11.854759999550879
+      },
+      "visual_full_ml (Baseline)": {
+        "n": 20,
+        "gate_pass_rate": 0.21999999999999997,
+        "complete_lap_success": 0.0,
+        "collision_rate": 0.8,
+        "safety_rate": 0.0,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 7.06231752398109,
+        "max_acceleration": 14.750419203892399,
+        "inference_time_ms_mean": 1185.1674799690954
+      },
+      "visual_full_ml (Lead-In)": {
+        "n": 20,
+        "gate_pass_rate": 0.22999999999999998,
+        "complete_lap_success": 0.0,
+        "collision_rate": 0.75,
+        "safety_rate": 0.0,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 6.171202855644415,
+        "max_acceleration": 13.426455434695653,
+        "inference_time_ms_mean": 2128.336419991683
+      },
+      "visual_hybrid (Baseline)": {
+        "n": 20,
+        "gate_pass_rate": 0.17,
+        "complete_lap_success": 0.0,
+        "collision_rate": 0.85,
+        "safety_rate": 0.0,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 7.8431372549019605,
+        "max_acceleration": 14.299310590498408,
+        "inference_time_ms_mean": 1166.3346900139004
+      },
+      "visual_hybrid (Lead-In)": {
+        "n": 20,
+        "gate_pass_rate": 0.25000000000000006,
+        "complete_lap_success": 0.0,
+        "collision_rate": 0.9,
+        "safety_rate": 0.0,
+        "dynamic_feasibility_rate": 1.0,
+        "max_velocity": 7.8431372549019605,
+        "max_acceleration": 13.158664043834321,
+        "inference_time_ms_mean": 2241.25212499639
+      }
+    }
+  }
+}
